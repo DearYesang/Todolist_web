@@ -70,6 +70,13 @@ export const auth = betterAuth({
 					};
 				},
 				afterVerification: async ({ ctx, user, context }) => {
+					// Signed in, "패스키 추가" sends no context. Without a session
+					// resolveUser has already refused a request without one, so the
+					// user here is the session's user.
+					if (!context) {
+						return { userId: user.id };
+					}
+
 					const registration = parsePasskeyRegistrationContext(context);
 					const existing = await ctx.context.internalAdapter.findUserByEmail(registration.email);
 					if (existing) {
