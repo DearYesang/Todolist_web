@@ -129,8 +129,9 @@
                         <option value={90}>90일</option>
                         <option value={365}>1년</option>
                     </select>
-                    <button class="btn btn-primary" onclick={handleCreate} disabled={isWorking}
-                        >비밀 링크 만들기</button>
+                    <button class="btn btn-primary" onclick={handleCreate} disabled={isWorking}>
+                        비밀 링크 만들기
+                    </button>
                     {#if latestUrl}
                         <button class="btn" onclick={copyLatestUrl}>복사</button>
                     {/if}

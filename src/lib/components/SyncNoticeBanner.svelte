@@ -45,8 +45,9 @@
                                     : '이 충돌은 내역 저장 후 수동 확인이 안전합니다.'}>
                                 내 변경 적용
                             </button>
-                            <button class="btn btn-small" onclick={() => keepServerConflict(conflict)}
-                                >서버 유지</button>
+                            <button class="btn btn-small" onclick={() => keepServerConflict(conflict)}>
+                                서버 유지
+                            </button>
                         </div>
                     </div>
                 {/each}

@@ -209,11 +209,13 @@
             tabindex="-1"
             onkeydown={handleCalendarKeydown}>
             <div class="date-picker-header">
-                <button class="date-picker-nav" type="button" aria-label="이전 달" onclick={() => moveMonth(-1)}
-                    >‹</button>
+                <button class="date-picker-nav" type="button" aria-label="이전 달" onclick={() => moveMonth(-1)}>
+                    ‹
+                </button>
                 <strong>{monthLabel}</strong>
-                <button class="date-picker-nav" type="button" aria-label="다음 달" onclick={() => moveMonth(1)}
-                    >›</button>
+                <button class="date-picker-nav" type="button" aria-label="다음 달" onclick={() => moveMonth(1)}>
+                    ›
+                </button>
             </div>
 
             <div class="date-picker-weekdays" aria-hidden="true">
