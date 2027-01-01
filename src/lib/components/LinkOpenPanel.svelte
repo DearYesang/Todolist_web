@@ -145,8 +145,9 @@
                 <span aria-hidden="true">🔗</span>
                 {$linkOpenState.title || '링크 열기'}
             </strong>
-            <button type="button" class="btn btn-small btn-ghost link-open-panel-close" onclick={dismissLinkOpen}
-                >닫기</button>
+            <button type="button" class="btn btn-small btn-ghost link-open-panel-close" onclick={dismissLinkOpen}>
+                닫기
+            </button>
         </div>
 
         <p class="link-open-panel-message">{summary.message}</p>

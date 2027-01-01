@@ -246,9 +246,10 @@
                                 {item.task.status === 'done' ? '☑️' : '🗓️'} {item.task.text}
                             </span>
                             {#if item.task.subtasks.length > 0}
-                                <small class="gantt-checklist-count"
-                                    >{item.task.subtasks.filter((subtask) => subtask.done).length}/{item.task.subtasks
-                                        .length}</small>
+                                <small class="gantt-checklist-count">
+                                    {item.task.subtasks.filter((subtask) => subtask.done).length}/{item.task.subtasks
+                                        .length}
+                                </small>
                             {/if}
                         </div>
 
@@ -268,8 +269,9 @@
                                     {#if item.task.subtasks.length > 3}
                                         <small>+{item.task.subtasks.length - 3}개</small>
                                     {/if}
-                                    <button class="btn btn-small" type="button" onclick={() => openTask(item.task.id)}
-                                        >상세</button>
+                                    <button class="btn btn-small" type="button" onclick={() => openTask(item.task.id)}>
+                                        상세
+                                    </button>
                                 </div>
                             </div>
                         {/if}

@@ -182,8 +182,9 @@
                             {/if}
                         </div>
                     {/each}
-                    <button class="btn btn-primary" onclick={syncNow} disabled={isWorking || connections.length === 0}
-                        >지금 동기화</button>
+                    <button class="btn btn-primary" onclick={syncNow} disabled={isWorking || connections.length === 0}>
+                        지금 동기화
+                    </button>
                 </div>
 
                 <details class="calendar-oauth-help">
@@ -210,7 +211,9 @@
                                 <button
                                     class="btn btn-small"
                                     onclick={() => disconnect(connection.id)}
-                                    disabled={isWorking}>연결 해제</button>
+                                    disabled={isWorking}>
+                                    연결 해제
+                                </button>
                             </div>
                         {/each}
                     </div>

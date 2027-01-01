@@ -214,8 +214,9 @@
                                 {:else}
                                     <div class="category-manager-name">
                                         <strong>{category.name}</strong>
-                                        <span
-                                            >{category.active} 진행 · {category.done} 완료 · {category.total} 전체</span>
+                                        <span>
+                                            {category.active} 진행 · {category.done} 완료 · {category.total} 전체
+                                        </span>
                                     </div>
                                 {/if}
                             </div>
@@ -226,20 +227,27 @@
                                         class="btn btn-small btn-primary"
                                         type="button"
                                         disabled={busy}
-                                        onclick={() => saveRename(category)}>저장</button>
-                                    <button class="btn btn-small" type="button" disabled={busy} onclick={cancelRename}
-                                        >취소</button>
+                                        onclick={() => saveRename(category)}>
+                                        저장
+                                    </button>
+                                    <button class="btn btn-small" type="button" disabled={busy} onclick={cancelRename}>
+                                        취소
+                                    </button>
                                 {:else}
                                     <button
                                         class="btn btn-small"
                                         type="button"
                                         disabled={busy || !category.id}
-                                        onclick={() => moveCategory(index, -1)}>위</button>
+                                        onclick={() => moveCategory(index, -1)}>
+                                        위
+                                    </button>
                                     <button
                                         class="btn btn-small"
                                         type="button"
                                         disabled={busy || !category.id}
-                                        onclick={() => moveCategory(index, 1)}>아래</button>
+                                        onclick={() => moveCategory(index, 1)}>
+                                        아래
+                                    </button>
                                     <button
                                         class="btn btn-small"
                                         type="button"
@@ -251,12 +259,16 @@
                                         class="btn btn-small"
                                         type="button"
                                         disabled={busy}
-                                        onclick={() => startRename(category.name)}>이름 변경</button>
+                                        onclick={() => startRename(category.name)}>
+                                        이름 변경
+                                    </button>
                                     <button
                                         class="btn btn-small btn-danger"
                                         type="button"
                                         disabled={busy}
-                                        onclick={() => handleClearCategory(category)}>삭제</button>
+                                        onclick={() => handleClearCategory(category)}>
+                                        삭제
+                                    </button>
                                 {/if}
                             </div>
                         </div>
@@ -288,7 +300,9 @@
                                 class="btn btn-primary"
                                 type="button"
                                 onclick={handleMerge}
-                                disabled={busy || !mergeSource || !mergeTarget}>병합</button>
+                                disabled={busy || !mergeSource || !mergeTarget}>
+                                병합
+                            </button>
                         </div>
                     </div>
                 {/if}

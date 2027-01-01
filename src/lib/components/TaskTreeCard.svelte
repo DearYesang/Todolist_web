@@ -248,7 +248,9 @@
                             class="subtask-action edit"
                             aria-label={`${subtask.text} 수정`}
                             title="수정"
-                            onclick={(event) => handleRenameSubtask(subtask, event)}>✏️</button>
+                            onclick={(event) => handleRenameSubtask(subtask, event)}>
+                            ✏️
+                        </button>
                         <button
                             class="subtask-action delete"
                             aria-label={`${subtask.text} 삭제`}
@@ -256,7 +258,9 @@
                             onclick={(event) => {
                                 event.stopPropagation();
                                 deleteSubtask(task.id, subtask.id);
-                            }}>×</button>
+                            }}>
+                            ×
+                        </button>
                     </div>
                 {/each}
             </div>
@@ -290,8 +294,13 @@
 
         <div class="card-secondary-actions">
             <button class="btn btn-calendar btn-small" onclick={handleCalendarDownload}>📅 일정 추가</button>
-            <button class="btn btn-danger" aria-label={`${task.text} 삭제`} title="작업 삭제" onclick={handleDeleteTask}
-                >🗑</button>
+            <button
+                class="btn btn-danger"
+                aria-label={`${task.text} 삭제`}
+                title="작업 삭제"
+                onclick={handleDeleteTask}>
+                🗑
+            </button>
         </div>
     </div>
 </div>

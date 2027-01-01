@@ -166,8 +166,9 @@
                     </div>
                 {/each}
             </div>
-            <span class="auth-status"
-                >Apple 패스키 선택 화면의 기존 이름은 기기 캐시 때문에 그대로 보일 수 있습니다.</span>
+            <span class="auth-status">
+                Apple 패스키 선택 화면의 기존 이름은 기기 캐시 때문에 그대로 보일 수 있습니다.
+            </span>
         {/if}
     </div>
 {/if}
