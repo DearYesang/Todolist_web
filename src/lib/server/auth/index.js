@@ -36,6 +36,7 @@ export const auth = betterAuth({
 	emailAndPassword: {
 		enabled: false
 	},
+	disabledPaths: ['/sign-in/social', '/link-social'],
 	plugins: [
 		passkey({
 			rpName: 'Todolist',
