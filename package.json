@@ -44,7 +44,13 @@
     "@esbuild-kit/core-utils": {
       "esbuild": "^0.25.0"
     },
-    "@sveltejs/kit": "$@sveltejs/kit"
+    "@sveltejs/kit": "$@sveltejs/kit",
+    "@vercel/nft": {
+      "glob": "^15.0.14"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.2.1"
+    }
   },
   "dependencies": {
     "@better-auth/drizzle-adapter": "^1.7.32",
